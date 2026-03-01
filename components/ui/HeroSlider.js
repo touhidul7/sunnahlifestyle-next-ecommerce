@@ -34,7 +34,7 @@ const slides = [
                 আমাদের সকল আউটলেট <span className="text-amber-300">খোলা</span> আছে!
             </>
         ),
-        subtitle: "জরুরী প্রয়োজনে: webteam@startechbd.com",
+        subtitle: "জরুরী প্রয়োজনে: 01968418218",
         gradient: "from-sky-700 to-sky-500",
     },
 ];

@@ -1,4 +1,5 @@
 import Container from "@/components/ui/Container";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -13,28 +14,29 @@ export default function Footer() {
           <div className="mt-4 rounded-3xl border border-white/10 p-5">
             <div className="text-xs opacity-70">9 AM - 8 PM</div>
             <div className="mt-1 text-3xl font-extrabold text-orange-400">
-              01610841495
+              01968418218
             </div>
           </div>
 
           <div className="mt-4 rounded-3xl border border-white/10 p-5">
             <div className="text-xs opacity-70">Store Locator</div>
-            <div className="mt-1 text-xl font-extrabold text-orange-400">
+            <a href="https://www.bing.com/maps/search?v=2&pc=FACEBK&mid=8100&mkt=en-US&fbclid=IwZXh0bgNhZW0CMTAAYnJpZBExcU9OVTBwYm1lODV6bm0zYXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7I0tNBAVdJWTKxZn19K8mQRj9c9NsFygpRv5KWYruDXYWv2Myu2_1JI0x2EA_aem_X5we1ma5LbuqT35hdiGyzA&FORM=FBKPL1&q=Dhaka%2C+Bangladesh&cp=23.704752%7E90.399452&lvl=14.2&style=r"
+              className="mt-1 text-xl font-extrabold text-orange-400">
               Find Our Stores
-            </div>
+            </a>
           </div>
         </div>
 
         {/* About */}
         <div>
           <div className="tracking-[0.25em] text-xs font-bold opacity-80">
-            ABOUT US
+            Quick Links
           </div>
           <ul className="mt-4 space-y-3 text-sm text-slate-300">
-            <li><a className="hover:text-white" href="#">Affiliate Program</a></li>
-            <li><a className="hover:text-white" href="#">Online Delivery</a></li>
-            <li><a className="hover:text-white" href="#">Refund and Return Policy</a></li>
-            <li><a className="hover:text-white" href="#">Blog</a></li>
+            <li><Link className="hover:text-white" href="/account">Account</Link></li>
+            <li><Link  className="hover:text-white" href="/shop">Shop</Link></li>
+            <li><Link className="hover:text-white" href="/cart">Cart</Link></li>
+            {/* <li><Link className="hover:text-white" href="/blog">Blog</Link></li> */}
           </ul>
         </div>
 
@@ -58,15 +60,15 @@ export default function Footer() {
           </div>
 
           <div className="mt-4 text-sm text-slate-300 space-y-2">
-            <div className="font-bold text-white">Star Tech Ltd</div>
+            <div className="font-bold text-white">Sunnah Lifestyle</div>
             <div>
-              Mirpur 10, Dhaka, Bangladesh
+              Dhaka, Bangladesh
             </div>
 
             <div className="pt-2">
-              <div className="text-xs opacity-70">Email:</div>
+              <div className="text-xs opacity-70">WhatsApp:</div>
               <div className="text-orange-400 font-semibold">
-                info@brittosoft.site
+                +880 1346-758741
               </div>
             </div>
           </div>
